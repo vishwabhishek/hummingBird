@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export outputs
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Local reference extraction, screenshots, & QA scripts
+reference/
+scripts/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+.env*.local

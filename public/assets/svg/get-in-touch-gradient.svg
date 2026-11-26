@@ -1,0 +1,26 @@
+<svg width="1280" height="414" viewBox="0 0 1280 414" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.2" filter="url(#filter0_df_361_30)">
+<path d="M-72.3357 528.044C-140.022 514.759 -141.584 479.612 -160.309 408.292C-270.325 276.805 -206.302 190.951 -121.554 197.041C-36.8054 203.131 -0.518142 264.394 73.3195 319.239C147.157 374.084 195.755 329.018 327.045 352.59C449.149 374.513 579.409 448.697 518.399 479.33C457.388 509.962 45.2138 551.115 -72.3357 528.044Z" fill="#3985BE"/>
+</g>
+<g opacity="0.8" filter="url(#filter1_f_361_30)">
+<path d="M1320.91 737.703C1290.51 805.582 1331.56 992.611 1253.62 996.074C1125.55 995.07 1046.04 857.319 1073.26 769.942C1086.69 726.843 1133.91 661.181 1178.45 568.772C1204.62 514.48 1208.83 381.12 1248.59 245.216C1288.08 110.213 1332.87 76.7647 1354.85 101.521C1398.16 150.278 1373.7 619.819 1320.91 737.703Z" fill="#F9E6BC"/>
+</g>
+<defs>
+<filter id="filter0_df_361_30" x="-318.746" y="96.7368" width="952.671" height="538.043" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_361_30"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_361_30" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect2_foregroundBlur_361_30"/>
+</filter>
+<filter id="filter1_f_361_30" x="873.928" y="-100.002" width="697.19" height="1290.08" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="97" result="effect1_foregroundBlur_361_30"/>
+</filter>
+</defs>
+</svg>

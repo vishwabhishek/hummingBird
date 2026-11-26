@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'PPNeueHummingbirdVariable';
+  src: url('/assets/fonts/ppneuehummingbird-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PPNeueHummingbirdInvert';
+  src: url('/assets/fonts/ppneuehummingbirdinvt-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-cream: #F4F4F1;
+  --color-charcoal: #272727;
+  --color-forest: #04433D;
+  --color-deep-teal: #013B4E;
+  --color-plum: #3E265A;
+  --color-mint: #CAE3DA;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-cream);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'PPNeueHummingbirdVariable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-cream);
+  color: var(--color-charcoal);
+}
+
+.font-invert {
+  font-family: 'PPNeueHummingbirdInvert', 'PPNeueHummingbirdVariable', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F4F1;
+}
+::-webkit-scrollbar-thumb {
+  background: #04433D;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #022E2A;
+}
+
+/* Selection */
+::selection {
+  background-color: #CAE3DA;
+  color: #04433D;
+}
+
+.paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse {
+    animation: none !important;
+  }
+}

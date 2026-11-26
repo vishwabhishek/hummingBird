@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 95 95">
+  <g id="Layer_3" data-name="Layer 3">
+    <rect x=".5" y=".5" width="94" height="94" rx="25" ry="25" shape-rendering="crispEdges" fill="#fff" stroke="#fff"/>
+    <g>
+      <path d="M28.5,63.5h7v-16.48l-10-7.27v20.85c0,1.61,1.35,2.91,3,2.91Z" fill="#4285f4"/>
+      <path d="M59.5,63.5h7c1.66,0,3-1.3,3-2.91v-20.85l-10,7.27" fill="#34a853"/>
+      <path d="M59.5,34.41v12.61l10-7.27v-3.88c0-3.6-4.24-5.65-7.2-3.49" fill="#fbbc04"/>
+      <path d="M35.5,47.01v-12.61l12,8.73,12-8.73v12.61l-12,8.73" fill="#ea4335"/>
+      <path d="M25.5,35.87v3.88l10,7.27v-12.61l-2.8-2.04c-2.97-2.16-7.2-.11-7.2,3.49Z" fill="#c5221f"/>
+    </g>
+  </g>
+</svg>

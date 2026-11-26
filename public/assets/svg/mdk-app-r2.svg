@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <g id="Layer_8" data-name="Layer 8">
+    <rect width="96" height="96" rx="26" ry="26" shape-rendering="crispEdges" fill="#2c3c3d"/>
+    <g>
+      <path d="M24.29,38.43v-5.14h5.14l23.73,24.29h0v5.14h-5.14s-23.74-24.29-23.74-24.29Z" fill="#ace563"/>
+      <path d="M30.02,54.93h-7.78v7.78h7.78v-7.78Z" fill="#ace563"/>
+      <path d="M44.88,38.43v-5.14h5.14l23.73,24.29h0v5.14h-5.14s-23.74-24.29-23.74-24.29Z" fill="#ace563"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+services:
+  litespeed-web:
+    build:
+      context: ../..
+      dockerfile: deploy/litespeed/Dockerfile
+    container_name: hummingbird-litespeed
+    ports:
+      - "8080:80"
+      - "8443:443"
+      - "8443:443/udp"
+    restart: unless-stopped
